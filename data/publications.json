@@ -2,16 +2,61 @@
   "schema_version": 1,
   "verified_at": "2026-07-24",
   "scholar_profile": "https://scholar.google.com/citations?user=28GYA-oAAAAJ&hl=en",
-  "scholar_unique_work_count": 25,
+  "scholar_unique_work_count": 27,
   "deduplication_policy": "One record per unique work; publication versions and duplicate Scholar rows are merged.",
   "work_defaults": {
     "inventory_source": "google-scholar"
   },
   "works": [
     {
-      "citation_key": "singer2026trustverify",
+      "citation_key": "staufer2026shutdowns",
+      "category": "academic",
+      "show_missing_resources": false,
+      "title": "Coordinating AI Agent Emergency Shutdowns",
+      "year": 2026,
+      "status": "Preprint",
+      "venue": "arXiv preprint",
+      "arxiv_id": "2612.29291",
+      "bibtex_type": "misc",
+      "verified_at": "2026-12-22",
+      "terminal_url": "https://arxiv.org/abs/2612.29291",
+      "terminal_venue": "Preprint 2026",
+      "scholar_title": "Coordinating AI Agent Emergency Shutdowns",
+      "scholar_citation_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=28GYA-oAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=28GYA-oAAAAJ:dQ2og3OwTAUC"
+    },
+    {
+      "citation_key": "paskov2026aef11",
       "category": "policy",
       "inventory_source": "terminal-public-writing",
+      "title": "AEF-1.1: Minimum Operating Conditions for Independent Third Party AI Evaluations",
+      "authors": [
+        "Patricia Paskov",
+        "Samira Nedungadi",
+        "Charles Foster",
+        "Annika Hallensleben",
+        "Matt Putz",
+        "Kevin Wei",
+        "Alan Chan",
+        "Jacob Charnock",
+        "Ethan Jiang",
+        "Amar Pandya",
+        "Randi Michel",
+        "Conrad Stosz"
+      ],
+      "year": 2026,
+      "status": "Draft for public discussion",
+      "venue": "AI Evaluator Forum",
+      "citation_notice": "Not for citation. This draft is not a final AEF standard.",
+      "publisher_url": "https://aievaluatorforum.org/aef-one/1-1",
+      "terminal_url": "https://aievaluatorforum.org/aef-one/1-1",
+      "pdf_url": "https://aievaluatorforum.org/AEF-1.1_Public_Discussion_Draft.pdf",
+      "verified_at": "2026-12-22",
+      "terminal_venue": "AI Evaluator Forum, December 17, 2026 (draft for public discussion, not for citation)",
+      "abstract": "Independent third-party AI evaluations are becoming increasingly central to AI governance approaches pursued by developers, governments, enterprises, and the public. However, the operating conditions of third-party evaluations can be opaque, even though they can significantly impact whether an evaluation is trustworthy and impartial. In particular, it can be challenging to understand whether an evaluator had sufficient access to assess the characteristics of interest, whether they enjoyed meaningful independence, and how transparently they shared their methods and findings. To address this, we present AEF-1.1, a standard and checklist that third-party evaluators can use to demonstrate how they achieved a set of operating conditions that support a baseline level of independence, access, and transparency during an evaluation."
+    },
+    {
+      "citation_key": "singer2026trustverify",
+      "category": "policy",
       "title": "Trust but Verify: Implementing Frontier AI Policy in California and Beyond",
       "authors": [
         "Scott R. Singer",
@@ -37,9 +82,11 @@
       "contribution": "Kevin Wei: Main author of the “Foundations: AI Assessment & Evaluation” chapter",
       "bibtex_type": "techreport",
       "bibtex_venue_field": "institution",
-      "verified_at": "2026-11-16",
+      "verified_at": "2026-12-22",
       "terminal_venue": "Carnegie Endowment for International Peace 2026",
-      "summary": "In the year since California’s Transparency in Frontier Artificial Intelligence Act passed, also known as Senate Bill 53 (SB 53), artificial intelligence (AI) has made striking advances in areas ranging from mathematics to coding. At the same time, previous hypothetical risks posed by frontier AI systems have become serious, documented concerns. For example, models have found and exploited previously unknown software vulnerabilities and gained unauthorized access to external databases. As AI capabilities continue to improve, such incidents are likely to become more frequent and consequential.\n\nPolicymakers recognize the need to respond but face an evidence dilemma: AI evolves so quickly that responding prematurely risks entrenching ineffective policies, while delaying action could leave society vulnerable to serious risks. SB 53 aims to alleviate this dilemma by generating more evidence about AI risks to inform future policies. It trusts frontier AI companies, which hold much of the relevant technical expertise, to design and implement appropriate risk management practices and disclose the evidence behind them. In parallel, the approach empowers government bodies to verify industry claims about risks and the effectiveness of those practices. This “trust but verify” approach, first outlined in the California Report on Frontier AI Policy, combines flexibility with independent accountability.\n\nThis report aims to guide the implementation of “trust but verify” approaches such as SB 53 and maximize the chances they accomplish their goals. The design choices California makes at the beginning of implementation—such as which companies should be subject to these policies, how detailed frontier AI frameworks should be, and how to triage information about AI incidents—will ground how California manages risks for years to come.\n\nThese questions matter not just in California but also around the world as governments grapple with the challenge of how to govern advanced AI systems. SB 53 has already inspired similar frameworks in New York and Illinois. Even where “trust but verify” frameworks are not adopted in their entirety, many of the most important questions this report examines will remain relevant. For example, many governments will want to have confidence that models have undergone appropriate safety testing before they allow models to be deployed, or receive incident reports when models cause serious harm within their borders. As the federal government grapples with similar questions, California’s experiment in frontier AI governance and implementation can offer real-world evidence to support thoughtful federal policy.\n\nSB 53 will not, and should not, be the final chapter in the story of how the United States governs advanced AI systems. California will need to strengthen its evaluation and assessment ecosystem, ensure that sufficient information on serious incidents is reported to the government, and respond to the novel challenges posed by potential recursive self-improvement—when AI fully automates AI R&D, potentially causing an intelligence explosion. However, it represents a critical first step that will inform the policies that follow. Given the profound uncertainty over the trajectory and pace of AI development, generating substantial evidence on AI’s capabilities and risks and developing a robust verification ecosystem can help policymakers make better decisions in the months and years to come."
+      "summary": "In the year since California’s Transparency in Frontier Artificial Intelligence Act passed, also known as Senate Bill 53 (SB 53), artificial intelligence (AI) has made striking advances in areas ranging from mathematics to coding. At the same time, previous hypothetical risks posed by frontier AI systems have become serious, documented concerns. For example, models have found and exploited previously unknown software vulnerabilities and gained unauthorized access to external databases. As AI capabilities continue to improve, such incidents are likely to become more frequent and consequential.\n\nPolicymakers recognize the need to respond but face an evidence dilemma: AI evolves so quickly that responding prematurely risks entrenching ineffective policies, while delaying action could leave society vulnerable to serious risks. SB 53 aims to alleviate this dilemma by generating more evidence about AI risks to inform future policies. It trusts frontier AI companies, which hold much of the relevant technical expertise, to design and implement appropriate risk management practices and disclose the evidence behind them. In parallel, the approach empowers government bodies to verify industry claims about risks and the effectiveness of those practices. This “trust but verify” approach, first outlined in the California Report on Frontier AI Policy, combines flexibility with independent accountability.\n\nThis report aims to guide the implementation of “trust but verify” approaches such as SB 53 and maximize the chances they accomplish their goals. The design choices California makes at the beginning of implementation—such as which companies should be subject to these policies, how detailed frontier AI frameworks should be, and how to triage information about AI incidents—will ground how California manages risks for years to come.\n\nThese questions matter not just in California but also around the world as governments grapple with the challenge of how to govern advanced AI systems. SB 53 has already inspired similar frameworks in New York and Illinois. Even where “trust but verify” frameworks are not adopted in their entirety, many of the most important questions this report examines will remain relevant. For example, many governments will want to have confidence that models have undergone appropriate safety testing before they allow models to be deployed, or receive incident reports when models cause serious harm within their borders. As the federal government grapples with similar questions, California’s experiment in frontier AI governance and implementation can offer real-world evidence to support thoughtful federal policy.\n\nSB 53 will not, and should not, be the final chapter in the story of how the United States governs advanced AI systems. California will need to strengthen its evaluation and assessment ecosystem, ensure that sufficient information on serious incidents is reported to the government, and respond to the novel challenges posed by potential recursive self-improvement—when AI fully automates AI R&D, potentially causing an intelligence explosion. However, it represents a critical first step that will inform the policies that follow. Given the profound uncertainty over the trajectory and pace of AI development, generating substantial evidence on AI’s capabilities and risks and developing a robust verification ecosystem can help policymakers make better decisions in the months and years to come.",
+      "scholar_title": "Trust but Verify: Implementing Frontier AI Policy in California and Beyond",
+      "scholar_citation_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=28GYA-oAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=28GYA-oAAAAJ:PR6Y55bgFSsC"
     },
     {
       "citation_key": "stelling2026evaluationgovernance",
@@ -98,6 +145,7 @@
     {
       "citation_key": "kolt2026legalalignment",
       "category": "academic",
+      "show_missing_resources": false,
       "title": "Legal Alignment for Safe and Ethical AI",
       "year": 2026,
       "status": "Published",
@@ -161,6 +209,7 @@
     {
       "citation_key": "wei2026incidentreporting",
       "category": "academic",
+      "show_missing_resources": false,
       "title": "Designing Incident Reporting Systems for Harms from General-Purpose AI",
       "year": 2026,
       "status": "Published",
@@ -432,6 +481,7 @@
     {
       "citation_key": "chan2025infrastructure",
       "category": "academic",
+      "show_missing_resources": false,
       "title": "Infrastructure for AI Agents",
       "year": 2025,
       "status": "Published",
@@ -471,6 +521,7 @@
     {
       "citation_key": "chan2024visibility",
       "category": "academic",
+      "show_missing_resources": false,
       "title": "Visibility into AI Agents",
       "year": 2024,
       "status": "Published",
@@ -488,6 +539,7 @@
     {
       "citation_key": "casper2024blackbox",
       "category": "academic",
+      "show_missing_resources": false,
       "title": "Black-Box Access is Insufficient for Rigorous AI Audits",
       "year": 2024,
       "status": "Published",

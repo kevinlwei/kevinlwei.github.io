@@ -3,15 +3,27 @@
 Source command: research
 Canonical site: https://kevinlwei.com/
 Maintainer: Kevin L. Wei
-Last updated: 2026-11-16
-Generated from source revision: b4c2384-working-tree
+Last updated: 2026-12-22
+Generated from source revision: 62982b2-working-tree
 
 ## Command output
 
 Display: [All] [A] Academic [P] Policy
 [A] Academic research · [P] Policy & public writing
-Showing all 29 publications
+Showing all 31 publications
 Check my [Google Scholar](https://scholar.google.com/citations?user=28GYA-oAAAAJ&hl=en) for the most up-to-date list of publications.
+
+[A] **Coordinating AI Agent Emergency Shutdowns**
+Preprint 2026
+Leon Staufer, Sam Boger, Oskar Galeev, Mick Yang, Stephen Casper, Ze Shen Chin, Avijit Ghosh, Amin Oueslati, Jinge Wang, **Kevin Wei**
+[+] Abstract [Publication](https://arxiv.org/abs/2612.29291)
+AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have proposed requiring "kill switches" that allow deployers to rapidly stop AI systems they control. However, the kill switch depends on a reliable process for rapidly identifying harmful behavior and communicating it to those in charge of flipping the switch. In mapping how detection, reporting, and intervention capabilities are distributed across the agent ecosystem, we find a coordination gap that arises when affected services can see the harm but those with control are unable to intervene due to a lack of evidence. Meanwhile, existing governance proposals require the existence of a kill switch without requiring the communication and coordination infrastructure necessary to flip the right kill switch at the right time. We propose two complementary mechanisms for coordinated incident response to help close that gap: (1) dedicated private reporting channels through which affected services can escalate evidence of harmful agent activity to relevant providers and infrastructure intermediaries, and (2) an incident clearinghouse that combines evidence from multiple sources and routes it to those able to intervene. To make emergency shutdowns a more viable defense against harms from AI agents, governments and industries should collaborate on establishing these coordination mechanisms.
+
+[P] **AEF-1.1: Minimum Operating Conditions for Independent Third Party AI Evaluations (Draft)**
+AI Evaluator Forum, December 17, 2026 (draft for public discussion only)
+Patricia Paskov, Samira Nedungadi, Charles Foster, Annika Hallensleben, Matt Putz, **Kevin Wei**, Alan Chan, Jacob Charnock, Ethan Jiang, Amar Pandya, Randi Michel, Conrad Stosz
+[+] Abstract [Draft](https://aievaluatorforum.org/aef-one/1-1)
+Independent third-party AI evaluations are becoming increasingly central to AI governance approaches pursued by developers, governments, enterprises, and the public. However, the operating conditions of third-party evaluations can be opaque, even though they can significantly impact whether an evaluation is trustworthy and impartial. In particular, it can be challenging to understand whether an evaluator had sufficient access to assess the characteristics of interest, whether they enjoyed meaningful independence, and how transparently they shared their methods and findings. To address this, we present AEF-1.1, a standard and checklist that third-party evaluators can use to demonstrate how they achieved a set of operating conditions that support a baseline level of independence, access, and transparency during an evaluation.
 
 [A] **FraudBench: A Legal Evaluation of AI Deception**
 NeurIPS 2026
@@ -200,6 +212,36 @@ Artificial intelligence is increasingly being used to make decisions about human
 
 ## Academic research
 
+### Coordinating AI Agent Emergency Shutdowns
+Authors: Leon Staufer, Sam Boger, Oskar Galeev, Mick Yang, Stephen Casper, Ze Shen Chin, Avijit Ghosh, Amin Oueslati, Jinge Wang, Kevin Wei
+Website venue and year: Preprint 2026
+[Google Scholar record](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=28GYA-oAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=28GYA-oAAAAJ:dQ2og3OwTAUC)
+Publication status and venue: Preprint — arXiv preprint
+Preferred citation: Leon Staufer, Sam Boger, Oskar Galeev, Mick Yang, Stephen Casper, Ze Shen Chin, Avijit Ghosh, Amin Oueslati, Jinge Wang, Kevin Wei (2026). Coordinating AI Agent Emergency Shutdowns. arXiv preprint. https://arxiv.org/abs/2612.29291
+BibTeX citation:
+```bibtex
+@misc{staufer2026shutdowns,
+  title = {Coordinating AI Agent Emergency Shutdowns},
+  author = {Leon Staufer and Sam Boger and Oskar Galeev and Mick Yang and Stephen Casper and Ze Shen Chin and Avijit Ghosh and Amin Oueslati and Jinge Wang and Kevin Wei},
+  year = {2026},
+  eprint = {2612.29291},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CY},
+  url = {https://arxiv.org/abs/2612.29291}
+}
+```
+arXiv identifier: [2612.29291](https://arxiv.org/abs/2612.29291)
+arXiv abstract-record URL: https://arxiv.org/abs/2612.29291
+arXiv HTML URL: https://arxiv.org/html/2612.29291
+PDF URL: https://arxiv.org/pdf/2612.29291
+DOI URL: Not applicable
+Publisher URL: Not applicable
+Current arXiv version: v1
+Metadata verified: 2026-12-22
+
+Abstract:
+AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have proposed requiring "kill switches" that allow deployers to rapidly stop AI systems they control. However, the kill switch depends on a reliable process for rapidly identifying harmful behavior and communicating it to those in charge of flipping the switch. In mapping how detection, reporting, and intervention capabilities are distributed across the agent ecosystem, we find a coordination gap that arises when affected services can see the harm but those with control are unable to intervene due to a lack of evidence. Meanwhile, existing governance proposals require the existence of a kill switch without requiring the communication and coordination infrastructure necessary to flip the right kill switch at the right time. We propose two complementary mechanisms for coordinated incident response to help close that gap: (1) dedicated private reporting channels through which affected services can escalate evidence of harmful agent activity to relevant providers and infrastructure intermediaries, and (2) an incident clearinghouse that combines evidence from multiple sources and routes it to those able to intervene. To make emergency shutdowns a more viable defense against harms from AI agents, governments and industries should collaborate on establishing these coordination mechanisms.
+
 ### The Promises and Limitations of Evaluation-Based AI Governance: Evidence from Expert Interviews
 Authors: Lily Stelling, Jacob Charnock, Kevin L. Wei, David Krueger
 Website venue and year: AIES 2026
@@ -327,8 +369,6 @@ DOI URL: Not applicable
 Publisher URL: https://openreview.net/forum?id=BypXEQa7mf
 Current arXiv version: v2
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
 Project: [Legal Alignment project](https://www.legal-alignment.ai/)
 
 Abstract:
@@ -396,9 +436,6 @@ DOI URL: https://doi.org/10.1609/aaai.v40i44.41139
 Publisher URL: https://ojs.aaai.org/index.php/AAAI/article/view/41139
 Current arXiv version: v2
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Project: No public link identified in the reviewed canonical sources as of 2026-07-24.
 
 Abstract:
 We introduce a conceptual framework and provide considerations for the institutional design of AI incident reporting systems, i.e., processes for collecting information about safety- and rights-related events caused by general-purpose AI. As general-purpose AI systems are increasingly adopted, they are causing more real-world harms and displaying the potential to cause significantly more dangerous incidents - events that did or could have caused harm to individuals, property, or the environment. Through a literature review, we develop a framework for understanding the institutional design of AI incident reporting systems, which includes seven dimensions: policy goal, actors submitting and receiving reports, type of incidents reported, level of risk materialization, enforcement of reporting, anonymity of reporters, and post-reporting actions. We then examine nine case studies of incident reporting in safety-critical industries to extract design considerations for AI incident reporting in the United States. We discuss, among other factors, differences in systems operated by regulatory vs. non-regulatory government agencies, near miss reporting, the roles of mandatory reporting thresholds and voluntary reporting channels, how to enable safety learning after reporting, sharing incident information, and clarifying legal frameworks for reporting. Our aim is to inform researchers and policymakers about when particular design choices might be more or less appropriate for AI incident reporting.
@@ -738,8 +775,6 @@ DOI URL: Not applicable
 Publisher URL: https://openreview.net/forum?id=Ckh17xN2R2
 Current arXiv version: v3
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
 Project: [GovAI publication page](https://www.governance.ai/research-paper/infrastructure-for-ai-agents)
 
 Abstract:
@@ -808,9 +843,6 @@ DOI URL: https://doi.org/10.1145/3630106.3658948
 Publisher URL: https://dl.acm.org/doi/10.1145/3630106.3658948
 Current arXiv version: v6
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Project: No public link identified in the reviewed canonical sources as of 2026-07-24.
 
 Abstract:
 Increased delegation of commercial, scientific, governmental, and personal activities to AI agents -- systems capable of pursuing complex goals with limited supervision -- may exacerbate existing societal risks and introduce new risks. Understanding and mitigating these risks involves critically evaluating existing governance structures, revising and adapting these structures where needed, and ensuring accountability of key stakeholders. Information about where, why, how, and by whom certain AI agents are used, which we refer to as visibility, is critical to these objectives. In this paper, we assess three categories of measures to increase visibility into AI agents: agent identifiers, real-time monitoring, and activity logging. For each, we outline potential implementations that vary in intrusiveness and informativeness. We analyze how the measures apply across a spectrum of centralized through decentralized deployment contexts, accounting for various actors in the supply chain including hardware and software service providers. Finally, we discuss the implications of our measures for privacy and concentration of power. Further work into understanding the measures and mitigating their negative impacts can help to build a foundation for the governance of AI agents.
@@ -843,19 +875,34 @@ DOI URL: https://doi.org/10.1145/3630106.3659037
 Publisher URL: https://dl.acm.org/doi/10.1145/3630106.3659037
 Current arXiv version: v3
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Project: No public link identified in the reviewed canonical sources as of 2026-07-24.
 
 Abstract:
 External audits of AI systems are increasingly recognized as a key mechanism for AI governance. The effectiveness of an audit, however, depends on the degree of access granted to auditors. Recent audits of state-of-the-art AI systems have primarily relied on black-box access, in which auditors can only query the system and observe its outputs. However, white-box access to the system's inner workings (e.g., weights, activations, gradients) allows an auditor to perform stronger attacks, more thoroughly interpret models, and conduct fine-tuning. Meanwhile, outside-the-box access to training and deployment information (e.g., methodology, code, documentation, data, deployment details, findings from internal evaluations) allows auditors to scrutinize the development process and design more targeted evaluations. In this paper, we examine the limitations of black-box audits and the advantages of white- and outside-the-box audits. We also discuss technical, physical, and legal safeguards for performing these audits with minimal security risks. Given that different forms of access can lead to very different levels of evaluation, we conclude that (1) transparency regarding the access and methods used by auditors is necessary to properly interpret audit results, and (2) white- and outside-the-box access allow for substantially more scrutiny than black-box access alone.
 
 ## Policy research
 
+### AEF-1.1: Minimum Operating Conditions for Independent Third Party AI Evaluations
+Authors: Patricia Paskov, Samira Nedungadi, Charles Foster, Annika Hallensleben, Matt Putz, Kevin Wei, Alan Chan, Jacob Charnock, Ethan Jiang, Amar Pandya, Randi Michel, Conrad Stosz
+Website venue and year: AI Evaluator Forum, December 17, 2026 (draft for public discussion, not for citation)
+Publication status and venue: Draft for public discussion — AI Evaluator Forum
+Citation notice: Not for citation. This draft is not a final AEF standard.
+arXiv identifier: Not applicable
+arXiv abstract-record URL: Not applicable
+arXiv HTML URL: Not applicable
+PDF URL: https://aievaluatorforum.org/AEF-1.1_Public_Discussion_Draft.pdf
+DOI URL: Not applicable
+Publisher URL: https://aievaluatorforum.org/aef-one/1-1
+Current arXiv version: Not applicable
+Metadata verified: 2026-12-22
+
+Abstract:
+Independent third-party AI evaluations are becoming increasingly central to AI governance approaches pursued by developers, governments, enterprises, and the public. However, the operating conditions of third-party evaluations can be opaque, even though they can significantly impact whether an evaluation is trustworthy and impartial. In particular, it can be challenging to understand whether an evaluator had sufficient access to assess the characteristics of interest, whether they enjoyed meaningful independence, and how transparently they shared their methods and findings. To address this, we present AEF-1.1, a standard and checklist that third-party evaluators can use to demonstrate how they achieved a set of operating conditions that support a baseline level of independence, access, and transparency during an evaluation.
+
 ### Trust but Verify: Implementing Frontier AI Policy in California and Beyond
 Authors: Scott R. Singer, Jon Bateman, Michael Chen, Stephen Clare, Mariano-Florentino (Tino) Cuéllar, Ian Klaus, Scott Kohler, Nada Madkour, Alasdair Phillips-Robins, Conrad Stosz, Kevin Wei, Sophie Williams, Marta Ziosi
 Website venue and year: Carnegie Endowment for International Peace 2026
 Contribution: Kevin Wei: Main author of the “Foundations: AI Assessment & Evaluation” chapter
+[Google Scholar record](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=28GYA-oAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=28GYA-oAAAAJ:PR6Y55bgFSsC)
 Publication status and venue: Published report — Carnegie Endowment for International Peace
 Preferred citation: Scott R. Singer, Jon Bateman, Michael Chen, Stephen Clare, Mariano-Florentino (Tino) Cuéllar, Ian Klaus, Scott Kohler, Nada Madkour, Alasdair Phillips-Robins, Conrad Stosz, Kevin Wei, Sophie Williams, Marta Ziosi (2026). Trust but Verify: Implementing Frontier AI Policy in California and Beyond. Carnegie Endowment for International Peace. https://carnegieendowment.org/research/2026/11/trust-but-verify-implementing-frontier-ai-policy-in-california-and-beyond#foundations-ai-assessment-and-evaluation
 BibTeX citation:
@@ -875,10 +922,7 @@ PDF URL: https://assets.carnegieendowment.org/files/FrontierAI-v8.pdf
 DOI URL: Not applicable
 Publisher URL: https://carnegieendowment.org/research/2026/11/trust-but-verify-implementing-frontier-ai-policy-in-california-and-beyond#foundations-ai-assessment-and-evaluation
 Current arXiv version: Not applicable
-Metadata verified: 2026-11-16
-Code: No public link identified in the reviewed canonical sources as of 2026-11-16.
-Data: No public link identified in the reviewed canonical sources as of 2026-11-16.
-Project: No public link identified in the reviewed canonical sources as of 2026-11-16.
+Metadata verified: 2026-12-22
 
 Abstract:
 No formal abstract is available in the reviewed sources.
@@ -921,8 +965,6 @@ Publisher URL: https://www.underwriting-agents.com/
 Current arXiv version: v2
 Metadata verified: 2026-07-24
 Metadata note: Author order follows the report PDF; the arXiv metadata places Derek Blum after Henri Winand.
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
 Project: [Report website](https://www.underwriting-agents.com/)
 
 Abstract:
@@ -958,9 +1000,6 @@ DOI URL: https://doi.org/10.7249/PEA3971-1
 Publisher URL: https://www.rand.org/pubs/perspectives/PEA3971-1.html
 Current arXiv version: v1
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Project: No public link identified in the reviewed canonical sources as of 2026-07-24.
 
 Abstract:
 This document presents a preliminary compilation of general-purpose AI (GPAI) evaluation practices that may promote internal validity, external validity and reproducibility. It includes suggestions for human uplift studies and benchmark evaluations, as well as cross-cutting suggestions that may apply to many different evaluation types. Suggestions are organised across four stages in the evaluation life cycle: design, implementation, execution and documentation. Drawing from established practices in machine learning, statistics, psychology, economics, biology and other fields recognised to have important lessons for AI evaluation, these suggestions seek to contribute to the conversation on the nascent and evolving field of the science of GPAI evaluations. The intended audience of this document includes providers of GPAI models presenting systemic risk (GPAISR), for whom the EU AI Act lays out specific evaluation requirements; third-party evaluators; policymakers assessing the rigour of evaluations; and academic researchers developing or conducting GPAI evaluations.
@@ -993,9 +1032,6 @@ DOI URL: Not applicable
 Publisher URL: https://www.governance.ai/research-paper/third-party-compliance-reviews-for-frontier-ai-safety-frameworks
 Current arXiv version: v2
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Project: No public link identified in the reviewed canonical sources as of 2026-07-24.
 
 Abstract:
 Safety frameworks have emerged as a best practice for managing risks from frontier artificial intelligence (AI) systems. However, it may be difficult for stakeholders to know if companies are adhering to their frameworks. This paper explores a potential solution: third-party compliance reviews. During a third-party compliance review, an independent external party assesses whether a frontier AI company is complying with its safety framework. First, we discuss the main benefits and challenges of such reviews. On the one hand, they can increase compliance with safety frameworks and provide assurance to internal and external stakeholders. On the other hand, they can create information security risks, impose additional cost burdens, and cause reputational damage, but these challenges can be partially mitigated by drawing on best practices from other industries. Next, we answer practical questions about third-party compliance reviews, namely: (1) Who could conduct the review? (2) What information sources could the reviewer consider? (3) How could compliance with the safety framework be assessed? (4) What information about the review could be disclosed externally? (5) How could the findings guide development and deployment actions? (6) When could the reviews be conducted? For each question, we evaluate a set of plausible options. Finally, we suggest "minimalist", "more ambitious", and "comprehensive" approaches for each question that a frontier AI company could adopt.
@@ -1029,9 +1065,6 @@ DOI URL: https://doi.org/10.7249/PEA3703-1
 Publisher URL: https://www.rand.org/pubs/perspectives/PEA3703-1.html
 Current arXiv version: v1
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Project: No public link identified in the reviewed canonical sources as of 2026-07-24.
 
 Abstract:
 The United States and China are among the world's top players in the development of advanced artificial intelligence (AI) systems, and both are keen to lead in global AI governance and development. A look at U.S. and Chinese policy landscapes reveals differences in how the two countries approach the governance of general-purpose artificial intelligence (GPAI) systems. Three areas of divergence are notable for policymakers: the focus of domestic AI regulation, key principles of domestic AI regulation, and approaches to implementing international AI governance. As AI development continues, global conversation around AI has warned of global safety and security challenges posed by GPAI systems. Cooperation between the United States and China might be needed to address these risks, and understanding the implications of these differences might help address the broader challenges for international cooperation between the United States and China on AI safety and security.
@@ -1060,8 +1093,6 @@ Publisher URL: https://www.rand.org/pubs/research_briefs/RBA3679-1.html
 Current arXiv version: Not applicable
 Metadata verified: 2026-07-24
 Metadata note: The RAND catalog names all four contributors; the brief's colophon says the brief was written by Kevin Wei and Carson Ezell and summarizes underlying work by all four.
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
 Project: [Underlying peer-reviewed publication](https://www.rand.org/pubs/external_publications/EP70704.html)
 
 Abstract:
@@ -1099,8 +1130,6 @@ Publisher URL: https://www.governance.ai/research-paper/open-sourcing-highly-cap
 Current arXiv version: v1
 Metadata verified: 2026-07-24
 Metadata note: The official PDF and arXiv metadata credit Jonas Schuett; the current Institute for Law & AI landing page incorrectly displays Jonas Freund. The credited author “K. Wei” is Kevin L. Wei.
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
 Project: [Institute for Law & AI working-paper record](https://law-ai.org/open-sourcing-highly-capable-foundation-models/)
 
 Abstract:
@@ -1131,9 +1160,6 @@ DOI URL: Not applicable
 Publisher URL: https://www.lawfaremedia.org/article/beyond-big-tech--the-revolutionary-potential-of-state-data-commons
 Current arXiv version: Not applicable
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Project: No public link identified in the reviewed canonical sources as of 2026-07-24.
 
 Abstract:
 No formal abstract is available in the reviewed sources.
@@ -1166,8 +1192,6 @@ Publisher URL: https://fas.org/publication/creating-transparency-and-fairness-in
 Current arXiv version: Not applicable
 Metadata verified: 2026-07-24
 Metadata note: The original PDF and SSRN use this full title; the migrated FAS page currently shortens its heading.
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
 Project: [Day One Project](https://fas.org/day-one-project/)
 
 Abstract:
@@ -1203,8 +1227,6 @@ DOI URL: Not applicable
 Publisher URL: https://cset.georgetown.edu/publication/china-explainable-ai-projects/
 Current arXiv version: Not applicable
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
 Project: [Original NSFC text](https://www.nsfc.gov.cn/publish/portal0/tab948/info89093.htm), [Archived original source](https://perma.cc/9C45-MK52)
 
 Abstract:
@@ -1238,8 +1260,6 @@ DOI URL: Not applicable
 Publisher URL: https://cset.georgetown.edu/publication/ai-pilot-zone-guidelines-revised-2020/
 Current arXiv version: Not applicable
 Metadata verified: 2026-07-24
-Code: No public link identified in the reviewed canonical sources as of 2026-07-24.
-Data: No public link identified in the reviewed canonical sources as of 2026-07-24.
 Project: [Original MOST text](https://most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2020/202012/t20201224_171987.html), [Archived original source](https://perma.cc/K27Q-ZWHN), [Original 2019 CSET translation](https://cset.georgetown.edu/publication/guidelines-for-national-new-generation-artificial-intelligence-innovation-and-development-pilot-zone-construction-work/)
 
 Abstract:
@@ -1249,6 +1269,6 @@ Summary: This translation presents revised Chinese guidelines for establishing A
 
 ## Metadata notes
 
-Google Scholar is used as the publication inventory (25 unique works after merging duplicate versions). arXiv and publisher/DOI records are used as the canonical metadata sources. Additional terminal public-writing links are included as additional records.
+Google Scholar is used as the publication inventory (27 unique works after merging duplicate versions). arXiv and publisher/DOI records are used as the canonical metadata sources. Additional terminal public-writing links are included as additional records.
 
 Thank you to arXiv for use of its open access interoperability.

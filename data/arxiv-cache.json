@@ -980,6 +980,46 @@
       "verified_at": "2026-11-16",
       "metadata_source": "https://arxiv.org/abs/2611.00465",
       "doi": "10.1609/aies.v9i4.43317"
+    },
+    "2612.29291": {
+      "arxiv_id": "2612.29291",
+      "version": "v1",
+      "versions": [
+        {
+          "version": "v1",
+          "date": "Thu, 17 Dec 2026 18:07:46 GMT",
+          "size": "890kb"
+        }
+      ],
+      "title": "Coordinating AI Agent Emergency Shutdowns",
+      "authors": [
+        "Leon Staufer",
+        "Sam Boger",
+        "Oskar Galeev",
+        "Mick Yang",
+        "Stephen Casper",
+        "Ze Shen Chin",
+        "Avijit Ghosh",
+        "Amin Oueslati",
+        "Jinge Wang",
+        "Kevin Wei"
+      ],
+      "abstract": "AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have proposed requiring \"kill switches\" that allow deployers to rapidly stop AI systems they control. However, the kill switch depends on a reliable process for rapidly identifying harmful behavior and communicating it to those in charge of flipping the switch. In mapping how detection, reporting, and intervention capabilities are distributed across the agent ecosystem, we find a coordination gap that arises when affected services can see the harm but those with control are unable to intervene due to a lack of evidence. Meanwhile, existing governance proposals require the existence of a kill switch without requiring the communication and coordination infrastructure necessary to flip the right kill switch at the right time. We propose two complementary mechanisms for coordinated incident response to help close that gap: (1) dedicated private reporting channels through which affected services can escalate evidence of harmful agent activity to relevant providers and infrastructure intermediaries, and (2) an incident clearinghouse that combines evidence from multiple sources and routes it to those able to intervene. To make emergency shutdowns a more viable defense against harms from AI agents, governments and industries should collaborate on establishing these coordination mechanisms.",
+      "published": "Thu, 17 Dec 2026 18:07:46 GMT",
+      "updated": "Thu, 17 Dec 2026 18:07:46 GMT",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "cs.CY",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "comment": "29 pages, 4 figures",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "abstract_url": "https://arxiv.org/abs/2612.29291",
+      "html_url": "https://arxiv.org/html/2612.29291",
+      "pdf_url": "https://arxiv.org/pdf/2612.29291",
+      "verified_at": "2026-12-22"
     }
   },
   "metadata_note": "Existing records use the arXiv OAI API. Records with metadata_source use citation metadata from the linked arXiv abstract page."

@@ -71,8 +71,10 @@ listed in the terminal and that every terminal publication has an AI record.
 
 The generated `ai/home.txt` mirrors the homepage introduction; the other AI
 snapshots mirror their corresponding commands, including expanded publication
-abstracts. Public contact details are preserved alongside the separate preferred
-AI-agent contact directive. Regenerate these snapshots after changing site copy.
+abstracts. AI snapshots use only the address in `preferred_ai_email` and link
+to the human PGP instructions for sensitive inquiries. Keep the `ai-contact`
+metadata in `index.html` and `404.html` in sync with the generator.
+Regenerate these snapshots after changing site copy.
 
 ### Direct HTTP access
 
